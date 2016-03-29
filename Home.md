@@ -12,7 +12,7 @@ Popular Movies displays a grid of movie posters based on the movie filter settin
 ![](https://drive.google.com/uc?export=download&id=0B8gBPER4i72wRzR6all6a3E4a1U)
 
 #### Technical Notes
-In Android Studio: use 'LOGTAG' as the logcat filter if you want to see what the guts of this app are doing, I tried to clean it up so that mostly useful info are ouputted.  The app also requires a themoviedb API key, which you must put in Strings resource xml file, it's at the very top and clearly marked.
+In Android Studio: use 'LOGTAG' as the logcat filter if you want to see what the guts of this app are doing, I tried to clean it up so that mostly useful info are ouputted.  **The app also requires a themoviedb API key**, which you must put in Strings resource xml file, it's at the very top and clearly marked.
 
 I used a singleton class (MovieTheater) to house movie, certification (G, PG-13, etc), and genre metadata.  The list of movies is persisted to SharedPreferences using Gson every time the user changes any movie filters, which triggers a call to `MovieTheater.updateMovies(List<Movie> movies)`.  MovieTheater's private constructor copies the list of movies from SharedPrefs every time it executes, which is usually once per 'app session'.  Specifically, this happens every time MovieTheater is killed for any reason.  This ensures that the list of Movies in MovieTheater is present and valid every time `MovieTheater.get()` is called, from any Activity, at any time, even if Android killed everything.
 
