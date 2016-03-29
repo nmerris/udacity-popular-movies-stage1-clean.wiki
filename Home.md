@@ -3,7 +3,7 @@
 #### Usage Notes
 Popular Movies displays a grid of movie posters based on the movie filter settings you select.  To avoid bogus results, only movies with a minimum total number of votes are shown, otherwise a single person can vote a horrible movie 10/10, and it would show up at the top of the list.  On phones, simply tap the filter button at the top of the screen, adjust the filters, and go back to see the new list of movies.  On tablets and larger devices, simply change the movie filters and watch as the list of movies is updated in real time!  To view the details of a single movie, click on the movie poster image.  From the details page, you can swipe left and right to view the details of the other movies from your movie list.
 
-[same screenshot as the image below image download](https://drive.google.com/file/d/0B8gBPER4i72wSW5lMW5oLUlaRzQ/view?usp=sharing)
+[same screenshot as the image below image download](https://drive.google.com/uc?export=download&id=0B8gBPER4i72wSW5lMW5oLUlaRzQ)
 
 ![](https://drive.google.com/uc?export=download&id=0B8gBPER4i72wSW5lMW5oLUlaRzQ)
 
