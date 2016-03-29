@@ -11,6 +11,8 @@ Popular Movies displays a grid of movie posters based on the movie filter settin
 
 ![](https://drive.google.com/uc?export=download&id=0B8gBPER4i72wRzR6all6a3E4a1U)
 
+![](https://drive.google.com/uc?export=download&id=0B8gBPER4i72wRFJlejAwVUJQQm5CS1JPV0poWVRIbXUwdVJV)
+
 #### Technical Notes
 In Android Studio: use 'LOGTAG' as the logcat filter if you want to see what the guts of this app are doing, I tried to clean it up so that mostly useful info are ouputted.  **The app also requires a themoviedb API key**, which you must put in Strings resource xml file, it's at the very top and clearly marked.
 
