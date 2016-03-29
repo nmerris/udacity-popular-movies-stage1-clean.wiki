@@ -10,7 +10,7 @@ Popular Movies displays a grid of movie posters based on the movie filter settin
 ![](https://drive.google.com/uc?export=download&id=0B8gBPER4i72wRzR6all6a3E4a1U)
 
 #### Technical Notes
-In Android Studio: use 'LOGTAG' as the logcat filter if you want to see what the guts of this app are doing, I tried to clean it up so that mostly useful info are ouputted.  **The app also requires a themoviedb API key**, which you must put in Strings resource xml file, it's at the very top and clearly marked.
+In Android Studio: use 'LOGTAG' as the logcat filter if you want to see what the guts of this app are doing, I tried to clean it up so that mostly useful info are displayed.  **The app also requires a themoviedb API key**, which you must put in Strings resource xml file, it's at the very top and clearly marked.
 
 I decided to use Android's compatibility libraries extensively.  This allows my app to target a min SDK of 11.  Also, as I understand it, Google pushes out compatibility library updates much more frequently than full OS version updates.  This means it would be a quick fix to address any Google related Android issues by simply updating the compatibility library version in the app build.gradle file.  I'll admit this caused me some headaches at first, like when it took me a while to figure out why the heck `onNavigateUp()` wasn't being called in PreferencesActivity.  I should have been using `onSupportNavigateUp()`!
 
